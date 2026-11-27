@@ -4,7 +4,7 @@ import { site, about, categories } from "@/data/site";
 import { listImages, firstNamed } from "@/lib/images";
 
 export const metadata = {
-  title: "About",
+  title: "About me",
   description: `About ${site.name}, ${site.role} in ${site.location}.`,
 };
 

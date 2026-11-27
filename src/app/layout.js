@@ -1,17 +1,17 @@
-import { Anybody, Hanken_Grotesk } from "next/font/google";
+import { IBM_Plex_Serif, Roboto } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { site } from "@/data/site";
 
-const display = Anybody({
+const display = IBM_Plex_Serif({
   subsets: ["latin"],
   axes: ["wdth"],
   variable: "--font-display",
   display: "swap",
 });
 
-const body = Hanken_Grotesk({
+const body = Roboto({
   subsets: ["latin"],
   variable: "--font-body",
   display: "swap",

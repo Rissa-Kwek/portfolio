@@ -14,7 +14,7 @@ export const site = {
   // Contact details (shown in the footer and the Contact link)
   email: "kwekrissa@example.com",
   instagram: "https://www.instagram.com/r1554.k",
-  instagramHandle: "@rissakwek",
+  instagramHandle: "@r1554.k",
 
   // Text on the home page
   homeFeaturedTitle: "Selected work",
@@ -110,5 +110,5 @@ export const contentIntro =
 export const content = [
   { title: "Concert recap reel", platform: "Instagram", url: "https://www.instagram.com/", image: "concert-recap.jpg", blurb: "Highlights from the night." },
   { title: "Behind the scenes at NDP", platform: "Instagram", url: "https://www.tiktok.com/", image: "ndp-bts.jpg", blurb: "What a parade day looks like from the camera side." },
-  { title: "Street walk", platform: "YouTube", url: "https://www.youtube.com/", image: "street-walk.jpg", blurb: "One afternoon, one camera." },
+  { title: "Street walk", platform: "Instagram", url: "https://www.youtube.com/", image: "street-walk.jpg", blurb: "One afternoon, one camera." },
 ];
