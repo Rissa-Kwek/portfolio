@@ -48,17 +48,19 @@ export const categories = [
     title: "Concerts",
     blurb: "Stage light, sweat and sound, from the front barrier to the back of the hall.",
     events: [
-      { slug: "event-1", title: "Concert name one", date: "2026", location: "Singapore", description: "A few words about this show." },
-      { slug: "event-2", title: "Concert name two", date: "2026", location: "Singapore", description: "A few words about this show." },
-    ],
+      { slug: "Fusion-26", title: "Fusion '26", date: "2026", location: "Singapore", description: "Youth concert at Scape" },
+      ],
   },
   {
     slug: "events",
     title: "Events",
     blurb: "Launches, gatherings and celebrations, covered the way the people in the room remember them.",
     events: [
-      { slug: "event-1", title: "Event name one", date: "2026", location: "Singapore", description: "A few words about this event." },
-      { slug: "event-2", title: "Event name two", date: "2026", location: "Singapore", description: "A few words about this event." },
+      { slug: "ictxplore-2026", title: "ICTxplore 2026", date: "2026", location: "Singapore", description: "A few words about this event." },
+      { slug: "klc-3", title: "Kids Learn Code 3rd Year Anniversary", date: "2025", location: "Singapore", description: "A few words about this event." },
+      { slug: "klc-3", title: "Kids Learn Code 3rd Year Anniversary", date: "2025", location: "Singapore", description: "A few words about this event." },
+      { slug: "dcb-ydcd", title: "Digital Citizenship Board Youth Digital Dialogue 2025", date: "2025", location: "Singapore", description: "A few words about this event." },
+      { slug: "rideforrations", title: "Ride For Rations 2026", date: "2026", location: "Singapore", description: "A few words about this event." },
     ],
   },
   {
@@ -75,8 +77,8 @@ export const categories = [
     title: "Street",
     blurb: "Ordinary streets, unrepeatable moments.",
     events: [
-      { slug: "event-1", title: "Street series one", date: "2026", location: "Singapore", description: "A few words about this series." },
-      { slug: "event-2", title: "Street series two", date: "2026", location: "Singapore", description: "A few words about this series." },
+      { slug: "bnw", title: "Street series bnw", date: "2026", location: "Singapore", description: "A few words about this series." },
+      { slug: "non-bnw", title: "Street series colour", date: "2026", location: "Singapore", description: "A few words about this series." },
     ],
   },
   {
@@ -84,8 +86,11 @@ export const categories = [
     title: "Sports",
     blurb: "Effort, speed and the half second that decides it.",
     events: [
-      { slug: "event-1", title: "Sports event one", date: "2026", location: "Singapore", description: "A few words about this event." },
-      { slug: "event-2", title: "Sports event two", date: "2026", location: "Singapore", description: "A few words about this event." },
+      { slug: "sailing" , title: "Singapore Sailing", date: "2025-6", location: "Singapore", description: "A few words about this event." },
+      { slug: "fencing", title: "Fencing Singapore", date: "2025", location: "Singapore", description: "A few words about this event." },
+      { slug: "archery", title: "Archery Association of Singapore", date: "2025", location: "Singapore", description: "A few words about this event." },
+      { slug: "tnf", title: "Track and Field Singapore", date: "2025", location: "Singapore", description: "A few words about this event." },
+      { slug: "others", title: "Others", date: "2025", location: "Singapore", description: "A few words about this event." },
     ],
   },
   {
@@ -93,8 +98,8 @@ export const categories = [
     title: "Dance",
     blurb: "Movement held still, without losing the motion.",
     events: [
-      { slug: "event-1", title: "Dance performance one", date: "2026", location: "Singapore", description: "A few words about this performance." },
-      { slug: "event-2", title: "Dance performance two", date: "2026", location: "Singapore", description: "A few words about this performance." },
+      { slug: "portraits", title: "Portraits for The Presence Project", date: "2026", location: "Singapore", description: "A few words about this performance." },
+      { slug: "moedancecamp", title: "MOE Dance Camp 2026", date: "2026", location: "Singapore", description: "A few words about this performance." },
     ],
   },
 ];
