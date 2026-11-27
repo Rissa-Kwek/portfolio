@@ -1,10 +1,10 @@
-import { IBM_Plex_Serif, Roboto } from "next/font/google";
+import { Roboto, Playfair } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { site } from "@/data/site";
 
-const display = IBM_Plex_Serif({
+const display = Playfair({
   subsets: ["latin"],
   axes: ["wdth"],
   variable: "--font-display",
