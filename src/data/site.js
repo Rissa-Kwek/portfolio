@@ -57,6 +57,7 @@ export const categories = [
     title: "Events",
     blurb: "Launches, gatherings and celebrations, covered the way the people in the room remember them.",
     events: [
+      { slug: "VOTW-26", title: "Voices of the World International Choir Festival 2026", date: "2026", location: "Singapore", description: "International Choir Festival" },
       { slug: "ictxplore-2026", title: "ICTxplore 2026", date: "2026", location: "Singapore", description: "A few words about this event." },
       { slug: "klc-3", title: "Kids Learn Code 3rd Year Anniversary", date: "2025", location: "Singapore", description: "A few words about this event." },
       { slug: "dcb-ydcd", title: "Digital Citizenship Board Youth Digital Dialogue 2025", date: "2025", location: "Singapore", description: "A few words about this event." },
