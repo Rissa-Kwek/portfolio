@@ -58,7 +58,6 @@ export const categories = [
     events: [
       { slug: "ictxplore-2026", title: "ICTxplore 2026", date: "2026", location: "Singapore", description: "A few words about this event." },
       { slug: "klc-3", title: "Kids Learn Code 3rd Year Anniversary", date: "2025", location: "Singapore", description: "A few words about this event." },
-      { slug: "klc-3", title: "Kids Learn Code 3rd Year Anniversary", date: "2025", location: "Singapore", description: "A few words about this event." },
       { slug: "dcb-ydcd", title: "Digital Citizenship Board Youth Digital Dialogue 2025", date: "2025", location: "Singapore", description: "A few words about this event." },
       { slug: "rideforrations", title: "Ride For Rations 2026", date: "2026", location: "Singapore", description: "A few words about this event." },
     ],
@@ -113,7 +112,7 @@ export const contentIntro =
   "Short videos, recaps and behind-the-scenes from the shoots. Tap any piece to watch it on the original platform.";
 
 export const content = [
-  { title: "Concert recap reel", platform: "Instagram", url: "https://www.instagram.com/", image: "concert-recap.jpg", blurb: "Highlights from the night." },
-  { title: "Behind the scenes at NDP", platform: "Instagram", url: "https://www.tiktok.com/", image: "ndp-bts.jpg", blurb: "What a parade day looks like from the camera side." },
-  { title: "Street walk", platform: "Instagram", url: "https://www.youtube.com/", image: "street-walk.jpg", blurb: "One afternoon, one camera." },
+  { title: "Fireworks behind the scenes reel", platform: "Instagram", url: "https://www.instagram.com/reel/DdVpfYLJtD1/?gwpx=azVzbnd5Mzh3MGl2", image: "fireworks-recap.jpg", blurb: "Highlights from the night." },
+  { title: "Behind the scenes at NDP", platform: "Instagram", url: "https://www.instagram.com/reel/Dcvn7qWpV9r/?fqnt=d2s4bTM4NWRueTBx", image: "ndp-bts.jpg", blurb: "What a parade day looks like from the camera side." },
+  { title: "Street walk", platform: "Instagram", url: "https://www.instagram.com/reel/DdypKf3JrRt/?utm_source=ig_web_copy_link&jplx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA== ", image: "street-walk.jpg", blurb: "One afternoon, one camera." },
 ];
