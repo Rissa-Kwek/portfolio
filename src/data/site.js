@@ -49,6 +49,7 @@ export const categories = [
     blurb: "Stage light, sweat and sound, from the front barrier to the back of the hall.",
     events: [
       { slug: "Fusion-26", title: "Fusion '26", date: "2026", location: "Singapore", description: "Youth concert at Scape" },
+      { slug: "VOTW-26", title: "Voices of the World International Choir Festival 2026", date: "2026", location: "Singapore", description: "International Choir Festival" },
       ],
   },
   {
@@ -59,6 +60,7 @@ export const categories = [
       { slug: "ictxplore-2026", title: "ICTxplore 2026", date: "2026", location: "Singapore", description: "A few words about this event." },
       { slug: "klc-3", title: "Kids Learn Code 3rd Year Anniversary", date: "2025", location: "Singapore", description: "A few words about this event." },
       { slug: "dcb-ydcd", title: "Digital Citizenship Board Youth Digital Dialogue 2025", date: "2025", location: "Singapore", description: "A few words about this event." },
+      { slug: "Chingay 2024", title: "Chingay 2024", date: "2024", location: "Singapore", description: "A few words about this event." },
       { slug: "rideforrations", title: "Ride For Rations 2026", date: "2026", location: "Singapore", description: "A few words about this event." },
     ],
   },
@@ -67,8 +69,8 @@ export const categories = [
     title: "National Day Parade",
     blurb: "Rehearsals, the main night and everything in between.",
     events: [
-      { slug: "gun-salute", title: "Ceremonial gun salute", date: "", location: "Singapore", description: "The gun crews, the salute and the flypast, from the pontoon at the water's edge." },
-      { slug: "stands-and-fireworks", title: "The stands and the fireworks", date: "", location: "Singapore", description: "Empty seats waiting for the crowd, and the night sky when the show ends." },
+      { slug: "ndp25", title: "NDP 2025", date: "", location: "Singapore", description: "At the Padang." },
+      { slug: "ndp26", title: "NDP 2026", date: "", location: "Singapore", description: "At the Kallang." },
     ],
   },
   {
@@ -78,6 +80,7 @@ export const categories = [
     events: [
       { slug: "bnw", title: "Street series bnw", date: "2026", location: "Singapore", description: "A few words about this series." },
       { slug: "non-bnw", title: "Street series colour", date: "2026", location: "Singapore", description: "A few words about this series." },
+      { slug: "planes", title: "Aviation", date: "2025-6", location: "Singapore", description: "A few words about this series." },
     ],
   },
   {
