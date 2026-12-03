@@ -13,6 +13,7 @@ const display = Playfair({
 
 const body = Roboto({
   subsets: ["latin"],
+  weight: ["400", "700", "900"],
   variable: "--font-body",
   display: "swap",
 });
