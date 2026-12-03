@@ -12,7 +12,7 @@ export const site = {
     "Rissa Kwek is a Singapore photographer covering concerts, events, the National Day Parade, street, sports and dance.",
 
   // Contact details (shown in the footer and the Contact link)
-  email: "kwekrissa@example.com",
+  email: "kwekrissa@gmail.com",
   instagram: "https://www.instagram.com/r1554.k",
   instagramHandle: "@r1554.k",
 
